@@ -1,4 +1,4 @@
-This example script provided will download a package from a website and calculate the time to pass onto the enrollment application plist.
+This example script will download a package from a website and calculate the time to pass onto the enrollment application plist.
 
 In the example script edit the url variable with the path to the package to download. 
 
