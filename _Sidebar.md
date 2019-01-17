@@ -20,3 +20,6 @@
 * [Application Signing and Archiving](./Application-Signing-and-Archiving)
 * [Packaging the Enrollment App](./Packaging)
 * [Process Workflow](./Process-Workflow)
+  * [Enrollment](./Enrollment-Script)
+  * [Download Speed Test](./Speed-Test)
+  * [Bundle Installation](./Bundle-Installation-Script)
