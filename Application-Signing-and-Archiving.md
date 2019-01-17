@@ -1,6 +1,6 @@
 Application Signing is a three step process of building debug versions of each target, creating the XPC connection anchors for communicating to the Jamf binary, and the final archive of the products.
 
-**NOTE:** The application signing certificates will be available options for you to use by adding your Apple ID to your build environment. This can be done by selecting Xcode from the menu bar -> Preferences -> Account Tab and adding your Apple ID associated with your developer access. If you do not have an Apple ID associated with the Apple Developer portal, you can take a look at the [Packaging](https://github.com/IBM/mac-ibm-enrollment-app/enrollment/wiki/Packaging#what-you-will-need) wiki page for instructions.
+**NOTE:** The application signing certificates will be available options for you to use by adding your Apple ID to your build environment. This can be done by selecting Xcode from the menu bar -> Preferences -> Account Tab and adding your Apple ID associated with your developer access. If you do not have an Apple ID associated with the Apple Developer portal, you can take a look at the [Packaging](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Packaging#what-you-will-need) wiki page for instructions.
 
 ### Assigning application signing certificates to build targets.
 a) In the Xcode IDE, select the enrollment project in the editor area as highlighted in the with the red box in the image below.
