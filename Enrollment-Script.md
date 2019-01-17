@@ -9,4 +9,4 @@ You will need to update the enrollmentAppItems with the correct information per 
 
 There is sample code in the script to use the JPS API to pull the users name into the hrFirstName. If you are not using the API then you will need to populate that value with some other method.
 
-[Example Script](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/support/enrollmentSample.py)
+[Example Script](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/scripts/enrollmentSample.py)
