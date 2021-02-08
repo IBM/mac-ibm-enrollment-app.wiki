@@ -9,4 +9,4 @@ In the Jamf Pro Server (JPS):
 4)  Set the policy to run ongoing and scope to all users.
 5)  Add the policy event during enrollment before the enrollment application is launched.
 
-[Example Script](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/scripts/speedtestSample.py)
+[Example Script](https://github.com/IBM/mac-ibm-enrollment-app/blob/legacy-v1/scripts/speedtestSample.py)
