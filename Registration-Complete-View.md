@@ -1,6 +1,6 @@
 Stored values for the Registration Complete View are found in `RegistrationCompleteChildVCConstants.swift`.
 
-![registrationCompleteImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/completion/registrationComplete.png)
+![registrationCompleteImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/completion/registrationComplete.png)
 
 1) string value stored in `RegistrationCompleteChildVC_Constants.header`
 
