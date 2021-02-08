@@ -1,5 +1,3 @@
-Welcome to the mac-ibm-enrollment-app wiki!
-
 Consider this project a starting point for creating the best enrollment experience for you and your organization.
 
 Although it is possible for any mac admin to adopt this project, some Swift application development experience will certainly aid in crafting a well polished application around your organization's brand and requirements.
