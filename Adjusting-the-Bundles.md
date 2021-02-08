@@ -1,13 +1,13 @@
 Adjusting the application bundle lists requires working in both interface builder and the code editor. The required files are `StackItems.storyboard`, `AppBundleConstants.swift`, as well as the ViewController.swift documents for each app bundle.
 
 A view of interface builder displaying `StackItems.storyboard`:
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/adjust/bundles/bundleStackView1.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/adjust/bundles/bundleStackView1.png)
 1.  interface builder displaying each view corresponding to a app bundle list
 2.  the identity inspector displaying the class assignment. this class corresponds to the swift file containing the code for that view controller.
 3.  each of the bundle view controllers contains a unique storyboardID assignment
 4.  additionally a unique label 
 
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/adjust/bundles/bundleStackView2.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/adjust/bundles/bundleStackView2.png)
 1.  select the stack item view controller you wish to edit
 2.  click the connection inspector to display the connections between interface objects and code
 
@@ -15,7 +15,7 @@ By hovering over a connection in the connection inspector, you can see the corre
 
 To remove an app from the bundle selected, click the x's adjacent to each connection in the connection inspector corresponding to app's placement in the list. Be aware that each app has both a title label and progress indicator as part of the listing.
 
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/adjust/bundles/bundleStackView3.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/adjust/bundles/bundleStackView3.png)
 1.  select the stack item view controller you wish to edit
 2.  click the show assistant editor button to split the IDE to display both interface builder and the code editor.
 
