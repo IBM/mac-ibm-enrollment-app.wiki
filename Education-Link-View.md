@@ -1,6 +1,6 @@
 Stored values for the Setup Complete Child View Controller are found in `SetupCompleteChildVCConstants.swift` and `WebLinkButtons.swift`.
 
-![bundleInstallViewImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/education/education.png)
+![bundleInstallViewImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/education/education.png)
 
 1) string value stored in `SetupCompleteChildVCConstants.swift`: `SetupCompleteChildVC_Constants.header`
 
