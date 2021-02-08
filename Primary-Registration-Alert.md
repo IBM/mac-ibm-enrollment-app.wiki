@@ -1,7 +1,7 @@
 Stored values for the these alerts are found in `AlertConstants.swift`. Below are examples of alerts displayed with the content applied from the constants file:
 
 ## Failure to Launch Alert
-![failureToLaunchAlertImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/primaryReg/alert/failureToLaunch.png)
+![failureToLaunchAlertImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/primaryReg/alert/failureToLaunch.png)
 
 This is alert is displayed in the event that the jamf binary can not be located based on the stored path found in `JAMFConstants.swift` at `JPSPaths.binaryPath`.
 
@@ -14,7 +14,7 @@ You can alter the text for the alert in `AlertConstants.swift`:
 **Button text**: `AlertText.UserInteractionButtons.quit`
 
 ## Opt-out Alert
-![optOutAlertImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/cancelAlert.png)
+![optOutAlertImage](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/cancelAlert.png)
 
 If a customer were to click the Cancel button on the primary registration view, they would receive the above alert. 
 
