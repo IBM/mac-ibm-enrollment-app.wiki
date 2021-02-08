@@ -1,6 +1,6 @@
 Stored values for the Bundle Selection Child View Controller are found in `BundleSelectionChildVCConstants.swift`.
 
-![bundleSelectionView](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/selection/bundleSelection.png)
+![bundleSelectionView](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/selection/bundleSelection.png)
 
 1) string value stored in `BundleSelectionChildVC_Constants.header`
 
