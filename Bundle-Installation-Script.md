@@ -6,4 +6,4 @@ In the Jamf Pro Server (JPS):
 3)  Create a custom event trigger that needs to be specified in the enrollment application. When the user selects next at the bundle selection screen this is the event trigger that is called.
 4)  Set the policy to run ongoing and scope to all users.
 
-[Example Script](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/scripts/bundleInstallSample.py)
+[Example Script](https://github.com/IBM/mac-ibm-enrollment-app/blob/legacy-v1/scripts/bundleInstallSample.py)
