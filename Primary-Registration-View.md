@@ -1,6 +1,6 @@
  Stored values for the Primary Registration Child View Controller are found in `PrimaryRegistrationChildVCConstants.swift`. Below is an example of the View Controller displaying the content applied from the constants file:
 
-![primaryRegistration](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/primaryReg/registrationPrimary.png)
+![primaryRegistration](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/primaryReg/registrationPrimary.png)
 
 1) The customer's first name is retrieved from the JPS and stored in the applications property list file (com.ibm.jamf.enrollment.plist) at the key associated to `PrimaryRegistrationChildVC_Constants.Keys.hrFirstName`.
 
@@ -26,7 +26,7 @@
 
 By examining the format for the Popup Buttons and the values available in the corresponding structures, you can also see additional values used for recording and analyzing the data.
 
-![popupButton1struct](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/labels/primaryReg/popupButton1struct.png)
+![popupButton1struct](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/labels/primaryReg/popupButton1struct.png)
 
 `PrimaryRegistrationChildVC_Constants.PopupBoxes.Info1.codes`: The equivalent values based on the parallel index value from `PrimaryRegistrationChildVC_Constants.PopupBoxes.Info1.list` recorded to the plist when a selection is made from the first info popup button.
 
