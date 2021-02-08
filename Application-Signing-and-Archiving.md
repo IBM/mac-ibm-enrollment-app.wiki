@@ -5,7 +5,7 @@ Application Signing is a three step process of building debug versions of each t
 ### Assigning application signing certificates to build targets.
 a) In the Xcode IDE, select the enrollment project in the editor area as highlighted in the with the red box in the image below.
 
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/signing/appSigning.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/signing/appSigning.png)
 
 1) Each one of the build targets will need to be addressed with elements 2 and 3, using the General tab. 
 
@@ -15,7 +15,7 @@ a) In the Xcode IDE, select the enrollment project in the editor area as highlig
 
 ### Build the Debug binaries
 To the right of the Play (build) button, choose the active scheme for each build target and press Command B to build. 
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/signing/selectBuildTargets.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/signing/selectBuildTargets.png)
 Once all three targets have been built, take note of the location of the enrollment app from in the Products directory in the project browser. You will need to know the path for configuring the JAMFIntegrationHelper.
 
 ### XPC Communication anchors
@@ -23,7 +23,7 @@ Quit XCode and configure the [xpc communication anchors](./XPC-Communication).
 
 ### Build and Archive
 With the anchor keys in place and the project loaded in XCode, select the enrollment product scheme, and from the menu bar select Product -> Archive.
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/signing/archive1.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/signing/archive1.png)
 Click the button labeled "Distribute Content".
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/master/images/wiki/signing/archive2.png)
+![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/signing/archive2.png)
 With the radio button for "Build Products" selected, click the Next button and choose a destination for the signed apps.
