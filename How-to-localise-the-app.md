@@ -1,0 +1,3 @@
+In this app the localization of the textual information is managed by a file called “[_Localizable.strings_](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/enrollment/enrollment/en.lproj/Localizable.strings)” that you can find inside the bundle ([Here](https://help.apple.com/xcode/mac/current/#/deve2bc11fab) you can find more information on how to configure your app to support multiple languages).
+
+**All the textual information saved in the configuration file is treated as if it is a Localizable.strings key.** If the key is not mapped in the Localizable.strings file, macOS will show the key directly and ignore custom localized text.
