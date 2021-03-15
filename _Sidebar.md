@@ -1,7 +1,6 @@
 * [Home](./Home)
   * [How to configure the app](./How-to-configure-the-app)
   * [Configuration property list structure](./Configuration-file-(.plist))
-  * [How to handle graphics assets](./How-to-handle-graphic-assets)
   * [How to localise the app](./How-to-localise-the-app)
   * How to customise app branding
     * [Configure Application Name](./Configure-Application-Name)
