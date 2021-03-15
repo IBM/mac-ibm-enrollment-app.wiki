@@ -12,6 +12,8 @@
 * Devs
   * [How to generate a changelong](./How-to-generate-a-changelog)
 * Legacy wiki
+  * [Configure Application Name](./Configure-Application-Name)
+  * [Images and Icons](./Images-and-Icons)
   * [Configure Text Labels](./Configure-Text-Labels)
     * [Primary Registration](./Primary-Registration-View)
        * [Alert](./Primary-Registration-Alert)
@@ -27,6 +29,9 @@
     * [Education Link View](./Education-Link-View)
   * [Adjusting Bundles](./Adjusting-the-Bundles)
   * [Adjusting Views and Navigation](./Adjusting-Views)
+  * [XPC Communication](./XPC-Communication)
+  * [Application Signing and Archiving](./Application-Signing-and-Archiving)
+  * [Packaging the Enrollment App](./Packaging)
   * [Process Workflow](./Process-Workflow)
     * [Enrollment](./Enrollment-Script)
     * [Download Speed Test](./Speed-Test)
