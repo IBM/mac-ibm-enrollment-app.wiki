@@ -12,7 +12,7 @@
   * [How to generate a changelong](./How-to-generate-a-changelog)
 * Legacy wiki
   * [Configure Application Name](./Configure-Application-Name---Legacy)
-  * [Images and Icons](./Images-and-Icons)
+  * [Images and Icons](./Images-and-Icons---Legacy)
   * [Configure Text Labels](./Configure-Text-Labels)
     * [Primary Registration](./Primary-Registration-View)
        * [Alert](./Primary-Registration-Alert)
