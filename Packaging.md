@@ -28,8 +28,8 @@ Package contents:
 1)  change the ownership for helper: `sudo chown root:wheel /path/to/com.ibm.JAMFIntegrationHelper`
 2)  change the permissions for the helper: `sudo chmod 755 /path/to/com.ibm.JAMFIntegrationHelper`
 
-##### LaunchDaemon (com.ibm.jamf.IntegrationHelper.plist):
-1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/legacy-v1/scripts/com.ibm.cio.be.PrivilegedCommandsHelper.plist)
+##### LaunchDaemon (com.ibm.cio.be.PrivilegedCommandsHelper.plist`):
+1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/scripts/com.ibm.cio.be.PrivilegedCommandsHelper.plist)
 2)  change ownership of the property list file: `sudo chown root:wheel /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
 3)  change permissions of the property list file: `sudo chmod 644 /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
 
