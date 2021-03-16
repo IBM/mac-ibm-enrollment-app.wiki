@@ -16,8 +16,8 @@
 ![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packaging1.png)
 Package contents:
    1) Enrollment application
-   2) LaunchDaemon for the JAMFIntegrationHelper
-   3) JAMFIntegrationHelper
+   2) LaunchDaemon for the PrivilegedCommandsHelper
+   3) PrivilegedCommandsHelper
    4) PostInstall script
 
 ### Building the installer package with PackageMaker
@@ -29,12 +29,12 @@ Package contents:
 2)  change the permissions for the helper: `sudo chmod 755 /path/to/com.ibm.JAMFIntegrationHelper`
 
 ##### LaunchDaemon (com.ibm.jamf.IntegrationHelper.plist):
-1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/legacy-v1/support/com.ibm.jamf.IntegrationHelper.plist)
-2)  change ownership of the property list file: `sudo chown root:wheel /path/to/com.ibm.jamf.IntegrationHelper.plist`
-3)  change permissions of the property list file: `sudo chmod 644 /path/to/com.ibm.jamf.IntegrationHelper.plist`
+1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/legacy-v1/scripts/com.ibm.cio.be.PrivilegedCommandsHelper.plist)
+2)  change ownership of the property list file: `sudo chown root:wheel /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
+3)  change permissions of the property list file: `sudo chmod 644 /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
 
 ##### PostInstall script
-1)  retrieve a copy of the [post install script](https://github.com/IBM/mac-ibm-enrollment-app/blob/legacy-v1/support/postinstall)
+1)  retrieve a copy of the [post install script](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/scripts/postinstall)
 2)  add the execute flag permission to the script: `sudo chmod +x /path/to/postinstall`
 
 #### Constructing the package
