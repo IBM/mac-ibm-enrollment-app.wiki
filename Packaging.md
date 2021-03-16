@@ -24,12 +24,12 @@ Package contents:
 #### Preparing the package contents
 ##### We need to change the ownership and permissions for the PrivilegedHelperTool and LaunchDaemon before adding them to the package project. We can use the Terminal.app (found in /Applications/Utilities/ on your Mac) to set the correct values. Replace /path/to/ with the path for each item. You can also drag and drop the file you are looking to set into the terminal to get the path.
 
-##### PrivilegedHelperTool (com.ibm.JAMFIntegrationHelper)
+##### PrivilegedHelperTool (com.ibm.cio.be.PrivilegedCommandsHelper)
 1)  change the ownership for helper: `sudo chown root:wheel /path/to/com.ibm.JAMFIntegrationHelper`
 2)  change the permissions for the helper: `sudo chmod 755 /path/to/com.ibm.JAMFIntegrationHelper`
 
 ##### LaunchDaemon (com.ibm.cio.be.PrivilegedCommandsHelper.plist`):
-1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/scripts/com.ibm.cio.be.PrivilegedCommandsHelper.plist)
+1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/Scripts/com.ibm.cio.be.PrivilegedCommandsHelper.plist)
 2)  change ownership of the property list file: `sudo chown root:wheel /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
 3)  change permissions of the property list file: `sudo chmod 644 /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
 
