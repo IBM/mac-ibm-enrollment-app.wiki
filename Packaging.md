@@ -25,8 +25,8 @@ Package contents:
 ##### We need to change the ownership and permissions for the PrivilegedHelperTool and LaunchDaemon before adding them to the package project. We can use the Terminal.app (found in /Applications/Utilities/ on your Mac) to set the correct values. Replace /path/to/ with the path for each item. You can also drag and drop the file you are looking to set into the terminal to get the path.
 
 ##### PrivilegedHelperTool (com.ibm.cio.be.PrivilegedCommandsHelper)
-1)  change the ownership for helper: `sudo chown root:wheel /path/to/com.ibm.JAMFIntegrationHelper`
-2)  change the permissions for the helper: `sudo chmod 755 /path/to/com.ibm.JAMFIntegrationHelper`
+1)  change the ownership for helper: `sudo chown root:wheel /path/to/com.ibm.cio.be.PrivilegedCommandsHelper`
+2)  change the permissions for the helper: `sudo chmod 755 /path/to/com.ibm.cio.be.PrivilegedCommandsHelper`
 
 ##### LaunchDaemon (com.ibm.cio.be.PrivilegedCommandsHelper.plist`):
 1)  retrieve a copy of the [launch daemon](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/Scripts/com.ibm.cio.be.PrivilegedCommandsHelper.plist)
@@ -47,9 +47,9 @@ Package contents:
 ![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packagingEnrollmentDestination.png)
 5)  In the Contents tab, click the button to Apply Recommendations to set the proper permissions:
 ![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packagingEnrollmentPermissions.png)
-6)  Drag and drop the compiled and signed build of the JAMFIntegrationHelper into the Contents side bar of PackageMaker. In the Configuration tab, set the Destination path to /Library/PrivilegedHelperTools: 
+6)  Drag and drop the compiled and signed build of the PrivilegedCommandsHelper into the Contents side bar of PackageMaker. In the Configuration tab, set the Destination path to /Library/PrivilegedHelperTools: 
 ![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packagingHelperDestination.png)
-    You should see that the permissions / ownership you set earlier are reflected in the Contents tab for the JAMFIntegrationHelper:
+    You should see that the permissions / ownership you set earlier are reflected in the Contents tab for the PrivilegedCommandsHelper:
 ![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packagingHelperPermissions.png)
 7)  Drag and drop the LaunchDaemon into the Contents side bar of PackageMaker. In the Configuration tab, set the Destination path to /Library/PrivilegedHelperTools: 
 ![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packagingLaunchDDestination.png)
