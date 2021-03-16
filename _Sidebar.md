@@ -28,7 +28,7 @@
     * [Education Link View](./Education-Link-View)
   * [Adjusting Bundles](./Adjusting-the-Bundles)
   * [Adjusting Views and Navigation](./Adjusting-Views)
-  * [XPC Communication](./XPC-Communication)
+  * [XPC Communication](./XPC-Communication---Legacy)
   * [Application Signing and Archiving](./Application-Signing-and-Archiving)
   * [Packaging the Enrollment App](./Packaging)
   * [Process Workflow](./Process-Workflow)
