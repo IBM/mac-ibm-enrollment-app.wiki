@@ -30,7 +30,7 @@
   * [Adjusting Views and Navigation](./Adjusting-Views)
   * [XPC Communication](./XPC-Communication---Legacy)
   * [Application Signing and Archiving](./Application-Signing-and-Archiving)
-  * [Packaging the Enrollment App](./Packaging)
+  * [Packaging the Enrollment App](./Packaging---Legacy)
   * [Process Workflow](./Process-Workflow)
     * [Enrollment](./Enrollment-Script)
     * [Download Speed Test](./Speed-Test)
