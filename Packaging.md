@@ -34,7 +34,7 @@ Package contents:
 3)  change permissions of the property list file: `sudo chmod 644 /path/to/com.ibm.cio.be.PrivilegedCommandsHelper.plist`
 
 ##### PostInstall script
-1)  retrieve a copy of the [post install script](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/scripts/postinstall)
+1)  retrieve a copy of the [post install script](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/scripts/postinstall.sh)
 2)  add the execute flag permission to the script: `sudo chmod +x /path/to/postinstall`
 
 #### Constructing the package
