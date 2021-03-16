@@ -12,9 +12,7 @@
     4)  Download the latest copy of "Auxiliary Tools for XCode"
     5)  Open the downloaded DMG file and copy PackageMaker to the /Applications directory on your Mac
 
-### Overview of the completed installer package
-![](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/packaging/packaging1.png)
-Package contents:
+### Package contents:
    1) Enrollment application
    2) LaunchDaemon for the PrivilegedCommandsHelper
    3) PrivilegedCommandsHelper
