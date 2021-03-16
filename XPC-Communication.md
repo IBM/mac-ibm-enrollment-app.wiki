@@ -4,7 +4,7 @@ In order to make calls to the JAMF binary, you will need privilege escalation an
 
 To securely tie the parent application to the helper allowing for the command to pass, you will need to set up anchor keys.
 
-### Setting up the privileged helper (JAMFIntegrationHelper)
+### Setting up the privileged helper (PrivilegedCommandsHelper)
 #####
 1.  Make sure your build targets all have proper signing certificates assigned in the Build Settings/General tab.
 2.  Build copies of each target. You will need the build path the enrollment app target for step 5.
@@ -12,7 +12,7 @@ To securely tie the parent application to the helper allowing for the command to
 4.  Copy the python tool to the root of your project folder.
 5.  From the terminal navigate to the root of your project folder and run the following :
 
-``` ./SMJobBlessUtil.py setreq /the/path/to/a/buildCopyOfYourApp enrollment/enrollment/Info.plist enrollment/JAMFIntegrationHelper/JAMFIntegrationHelper-Info.plist ```
+``` ./SMJobBlessUtil.py setreq /the/path/to/a/buildCopyOfYourApp enrollment/enrollment/Info.plist enrollment/PrivilegedCommandsHelper/PrivilegedCommandsHelper-Info.plist ```
 
 This should create anchor keys in both the Info.plist for the app and -Info.plist of the helper. You can validate that the certificates are properly matching using the check option of the Utility:
 
@@ -23,5 +23,5 @@ A blank return means success, but generally we are looking to see that no messag
 from enrollment.app Info.plist:
 ![Main Application Info.plist](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/xpc/appPlistAnchors.png)
 
-from JAMFIntegrationHelper-Info.plist:
+from PrivilegedCommandsHelper-Info.plist:
 ![Helper-Info.plist](https://github.com/IBM/mac-ibm-enrollment-app/blob/main/images/wiki/xpc/helperPlistAnchor.png)
