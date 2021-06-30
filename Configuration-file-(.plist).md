@@ -8,16 +8,16 @@ The structure that this .plist file must respect is the following:
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
 | phase | YES | Text | The phase that drive the app to the correct workflow. |
-| policies | YES | [JamfPoliciesStore](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#jamfpoliciesstore) | The object that provide the Jamf policies the app needs. |
-| userInfo | YES | [UserInfo](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#userinfo) | Info about the user. |
-| networkInfo | NO | [NetworkInfo](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#networkinfo) | Info about the network. |
+| policies | YES | [JamfPoliciesStore](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#jamfpoliciesstore) | The object that provide the Jamf policies the app needs. |
+| userInfo | YES | [UserInfo](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#userinfo) | Info about the user. |
+| networkInfo | NO | [NetworkInfo](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#networkinfo) | Info about the network. |
 | selectedBundles | NO | [Text] | User’s selected budles. |
-| selectedRegistrationInfo | NO | [[RegistrationChoice](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#registrationchoice)] | User's selected registration info. |
-| registration | NO* | [RegistrationData](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#registrationdata) | Registration module's data. |
-| postRegistrationPage | NO** | [PostRegistrationPage](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#postregistrationpage) | Post registration page's data. |
-| bundleSelectionPage | NO* | [BundleSelectionPage](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#bundleselectionpage) | Bundle selection page's data. |
-| bundleInstallationPage | NO*** | [BundleInstallationPage](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#bundleinstallationpage) | Bundle installation page's data. |
-| postInstallationPage | NO*** | [PostInstallationPage](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#postinstallationpage) | Post installation page's data. |
+| selectedRegistrationInfo | NO | [[RegistrationChoice](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#registrationchoice)] | User's selected registration info. |
+| registration | NO* | [RegistrationData](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#registrationdata) | Registration module's data. |
+| postRegistrationPage | NO** | [PostRegistrationPage](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#postregistrationpage) | Post registration page's data. |
+| bundleSelectionPage | NO* | [BundleSelectionPage](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#bundleselectionpage) | Bundle selection page's data. |
+| bundleInstallationPage | NO*** | [BundleInstallationPage](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#bundleinstallationpage) | Bundle installation page's data. |
+| postInstallationPage | NO*** | [PostInstallationPage](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#postinstallationpage) | Post installation page's data. |
 
 *: At least one parameter between “registration” and “bundleSelectionPage” needs to be defined;  
 **: Mandatory if the registration parameter has been defined.  
@@ -65,7 +65,7 @@ This object provide the info needed to show the registration process.
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| pages | YES | [[RegistrationPage](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#registrationpage)] | The array of pages that will be showed during in the registration module. |
+| pages | YES | [[RegistrationPage](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#registrationpage)] | The array of pages that will be showed during in the registration module. |
 | registrationStatus | NO | Bool | True if the user already completed the registration module. |
 
 ## RegistrationPage
@@ -73,10 +73,10 @@ This object provide all the customisable info for the registration page it repre
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| title | YES | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The title info of the registration page. |
-| subtitle | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The subtitle info of the registration page. |
-| fields | YES | [[RegistrationField](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#registrationfield)] | The array of registration fields showed by the page. |
-| footer | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The footer info of the registration page. |
+| title | YES | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The title info of the registration page. |
+| subtitle | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The subtitle info of the registration page. |
+| fields | YES | [[RegistrationField](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#registrationfield)] | The array of registration fields showed by the page. |
+| footer | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The footer info of the registration page. |
 
 ## InfoLabel
 This object is used to configure the text label with the info button on the right.
@@ -84,14 +84,14 @@ This object is used to configure the text label with the info button on the righ
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
 | label | YES | Text | The label for the text field. |
-| infoSection | NO | [InfoSection](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infosection) | The info showed when the user click on the info button on the right of the text field. If not defined the info button will not appear. |
+| infoSection | NO | [InfoSection](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infosection) | The info showed when the user click on the info button on the right of the text field. If not defined the info button will not appear. |
 
 ## InfoSection
 This object provide the informations to be showed inside the info popup.
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| fields | YES | [[InfoField](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infofield)] | The array of info fields. |
+| fields | YES | [[InfoField](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infofield)] | The array of info fields. |
 
 ## InfoField
 
@@ -110,7 +110,7 @@ This object represent the registration field inside the registration page.
 | key | YES | Text | The key that represent this field. |
 | multipleChoiceAllowed | YES | Bool | True if the field allows to chose multiple options. |
 | showTitle | NO | Bool | True if the title of the field should be showed. |
-| options | YES | [[RegistrationField.Option](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#registrationfieldoption)] | The array of the options for this field. |
+| options | YES | [[RegistrationField.Option](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#registrationfieldoption)] | The array of the options for this field. |
 
 ## RegistrationField.Option
 This object represent an option of the registration field.
@@ -126,21 +126,21 @@ This object provide all the customisable info for the post registration page.
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| title | YES | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
-| subtitle | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
+| title | YES | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
+| subtitle | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
 | body | YES | Text | The body of the page. |
 | needsRestart | NO | Bool | True if you need a restart button on the post registration page. By default is false. |
 | restartTimeout | NO | Int | The timeout for the restart in seconds. By default is 300 (5 minutes). |
-| footer | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The footer of the page. |
+| footer | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The footer of the page. |
 
 ## BundleSelectionPage
 This object provide all the info needed to show the bundle selection page.
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| title | YES | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
-| subtitle | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
-| bundles | YES | [EnrollmentBundle](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#enrollmentbundle) | The array of bundle to show in the page. |
+| title | YES | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
+| subtitle | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
+| bundles | YES | [EnrollmentBundle](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#enrollmentbundle) | The array of bundle to show in the page. |
 
 ## EnrollmentBundle
 This object represent a bundle.
@@ -152,12 +152,12 @@ This object represent a bundle.
 | description | YES | Text | The description of the bundle. |
 | key | YES | Text | The key that represent the bundle. |
 | icon | YES | Text | The title of the icon for the bundle. |
-| status | YES | Int - [InstallationStatus](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#installationstatus) | The installation status for the bundle. 0 by default. |
+| status | YES | Int - [InstallationStatus](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#installationstatus) | The installation status for the bundle. 0 by default. |
 | bundleMessaging | NO | Text | The installation message for the bundle. Written by the installation script. |
 | time | NO | Text | The time needed to install the bundle. |
 | size | NO | Bool | The size in MB of the bundle. |
 | recommended | YES | Bool | True if the bundle is recommended. |
-| apps | YES | [EnrollmentBundle.App](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#enrollmentbundleapp) | The array of the apps in the bundle. |
+| apps | YES | [EnrollmentBundle.App](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#enrollmentbundleapp) | The array of the apps in the bundle. |
 
 ## InstallationStatus
 Installation status is an enumerator with integer raw value that represent the status of the installation of a bundle or a single app. The value that it can represent are:
@@ -180,7 +180,7 @@ This object represent one bundle’s app.
 | title | YES | Text | The title of the app. |
 | description | YES | Text | The description of the app. |
 | key | YES | Text | The key that represent the app. |
-| status | YES | [InstallationStatus](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#installationstatus) | The installation status of the app. |
+| status | YES | [InstallationStatus](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#installationstatus) | The installation status of the app. |
 | icon | YES | Text | The name of the icon of the app. |
 
 ## BundleInstallationPage
@@ -188,8 +188,8 @@ This object provide the info needed to show the bundle installation page.
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| title | YES | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
-| subtitle | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
+| title | YES | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
+| subtitle | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
 | bundleInstallationStatus | YES | Bool | True if the bundle installation is completed. |
 
 ## PostInstallationPage
@@ -197,9 +197,9 @@ This object provide all the customisable info for the post installation page.
 
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
-| title | YES | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
-| subtitle | NO | [InfoLabel](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
-| items | YES | [[PostInstallationPage.Item](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#postinstallationpageitem)] | The array of items for the page. |
+| title | YES | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
+| subtitle | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
+| items | YES | [[PostInstallationPage.Item](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#postinstallationpageitem)] | The array of items for the page. |
 | needsRestart | NO | Bool | True if you need a restart button on the post installation page. By default is false. |
 | restartTimeout | NO | Int | The timeout for the restart in seconds. By default is 300 (5 minutes). |
 
@@ -212,7 +212,7 @@ This object represent an item of the post installation page.
 | description | YES | Text | The description of the item. |
 | iconName | YES | Text | The icon name. |
 | alternateDescription | NO | Text | The alternative description. |
-| ctaType | YES | String - [CTAType](https://github.ibm.com/Mac-At-IBM/MacAtIBM_v3.5/wiki/Configuration-file-(.plist)#ctatype) | The call to action type for the item. |
+| ctaType | YES | String - [CTAType](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#ctatype) | The call to action type for the item. |
 | ctaPayload | NO* | Text | The CTA payload. |
 
 \*: Needed if ctaType is different from “none”.
