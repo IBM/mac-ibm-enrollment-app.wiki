@@ -140,7 +140,7 @@ This object provide all the info needed to show the bundle selection page.
 | --- | --------- | ---- | ---- |
 | title | YES | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The title of the page. |
 | subtitle | NO | [InfoLabel](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#infolabel) | The subtitle of the page. |
-| bundles | YES | [EnrollmentBundle](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#enrollmentbundle) | The array of bundle to show in the page. |
+| bundles | YES | [[EnrollmentBundle](https://github.com/IBM/mac-ibm-enrollment-app/wiki/Configuration-file-(.plist)#enrollmentbundle)] | The array of bundle to show in the page. |
 
 ## EnrollmentBundle
 This object represent a bundle.
